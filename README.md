@@ -35,5 +35,8 @@ We are trying our best to prevent cheaters from hacking in the servers and the b
 **How can I trust you?**  
 My name is publicly shown and there's a [VirusTotal](https://www.virustotal.com/gui/file/9661b6ac635acade4f2a1c327823e64ab473791c3d7ef0e62ecf39ea541529aa/detection) scan that anyone can check. A couple of engines may flag it but that's known as a false positive from the code obfuscation (the same thing that keeps the evil cheaters out) but its not actual malware.
 
+**What does it actually do?**  
+It connects your game to our private servers and patches Gorilla Tag in memory when your playing and it doesn't read your files/leave anything behind when you close the game.
+
 **Why is it not on Quest?**  
 It would basically mean that we would give people a pirated version with modifications and I don't support pirating in anyway.
