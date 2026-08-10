@@ -18,6 +18,8 @@
 6. Drag and drop **`bettergorillatag.dll`** directly into the **`BepInEx\plugins`** folder.
 7. ENJOY
 
+1. Or if you dont wanna do that just install the installer!
+
 ---
 
 ## How to Install - Quest
